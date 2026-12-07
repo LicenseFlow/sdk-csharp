@@ -5,6 +5,15 @@ All notable changes to the LicenseFlow .NET SDK will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.0](https://github.com/Lade007/seamless-ux-studio/compare/sdk-cs-vv2.3.0...sdk-cs-vv2.4.0) (2026-12-07)
+
+
+### Features
+
+* **milestone6:** implement multi-region federation, native desktop parity, otel tracing, and marketplace packaging ([a941ffd](https://github.com/Lade007/seamless-ux-studio/commit/a941ffd7da695f46c59fc6787621a9a957fa38a3))
+* **platform:** consolidate duplicate pages, modernize sidebar, enforce tier gating, and align CLI/SDK canonical endpoints ([e2d2d68](https://github.com/Lade007/seamless-ux-studio/commit/e2d2d68404960b9e555cb8af56379cba28ae5bb9))
+* **roadmap:** multi-region federation, desktop native parity (C++/C#), docs search & scroll fix, AI governance SEO ([de38318](https://github.com/Lade007/seamless-ux-studio/commit/de3831801389a6df9f270b0c0fe287792fb690b4))
+
 ## [2.3.0] - 2026-10-13
 
 ### Changed
